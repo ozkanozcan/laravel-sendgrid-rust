@@ -1,6 +1,6 @@
 # laravel-sendgrid
 
-> Part of **OzSuite**, open-source packages for Laravel Rust by Özkan Özcan. See [all OzSuite packages](https://github.com/ozkanozcan/laravel-rust-packages).
+> Part of **OzSuite**, open-source packages for Laravel Rust by Özkan Özcan. A community package, not an official Laravel package. See [all OzSuite packages](https://github.com/ozkanozcan/laravel-rust-packages).
 
 SendGrid mail transport for [Laravel Rust](https://laravel.com/rust), with a framework-independent client for
 SendGrid's v3 Mail Send API.
