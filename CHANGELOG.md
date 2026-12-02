@@ -1,0 +1,18 @@
+# Changelog
+
+All notable changes to this project are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project follows
+[Semantic Versioning](https://semver.org/) (0.x releases may change the API between minor versions).
+
+## [0.1.0] - 2026-12-02
+
+First release, a Rust counterpart of `s-ichikawa/laravel-sendgrid-driver` and `symfony/sendgrid-mailer`.
+
+### Added
+
+- `sendgrid` mail driver for Laravel Rust (`MAIL_MAILER=sendgrid`) and `SendGridServiceProvider`.
+- Framework-independent `SendGridClient` and `Mail` for SendGrid's v3 Mail Send API.
+- Display names, cc, bcc, reply-to, text and HTML bodies, attachments, inline (CID) images, headers and tags.
+- `Options`: dynamic templates, categories, custom args, `send_at`, `batch_id`, `asm`, IP pool, mail and tracking
+  settings, sandbox mode and raw extra fields.
+- EU data residency through `SENDGRID_ENDPOINT`, API errors that fail queued mail without retries on permanent 4xx.
